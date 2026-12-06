@@ -1,0 +1,13 @@
+{
+  "name": "pr5-express-pug-todo",
+  "version": "1.0.0",
+  "description": "Практичне завдання № 5 — Express.js, REST API та шаблонізатор Pug",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "pug": "^3.0.3"
+  }
+}

@@ -1,0 +1,19 @@
+extends layout.pug
+
+block title
+  | #{pageTitle}
+
+block content
+  h1 #{pageTitle}
+  p Загальна кількість задач: #{tasks.length}
+  if tasks.length > 0
+    ul
+      each task in tasks
+        li
+          if task.completed
+            span.done ##{task.id}. #{task.title}
+            span.badge Виконано
+          else
+            span ##{task.id}. #{task.title}
+            span.badge.badge-pending У процесі
+  else
